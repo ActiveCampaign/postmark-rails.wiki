@@ -40,3 +40,26 @@ class TestMailer < ActionMailer::Base
 
 end
 ```
+
+## Sending in batches
+
+While Postmark is focused on transactional email, we understand that developers
+with higher volumes or processing time constraints need to send their messages
+in batches. To facilitate this we provide a batching endpoint that permits you
+to send up to 500 well-formed Postmark messages in a single API call.
+
+``` ruby
+client = Postmark::ApiClient.new('your-api-token')
+
+messages = []
+messages << DigestMailer.weekly_digest(@user1)
+messages << DigestMailer.weekly_digest(@user2)
+
+client.deliver_messages(messages)
+
+messages.first.delivered?
+# => true
+
+messages.all?(&:delivered)
+# => true
+```
