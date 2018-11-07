@@ -5,8 +5,8 @@
 
 ## API overview
 
-* [Email sending](https://github.com/wildbit/postmark-gem/wiki/Email-sending)
-* [Error Handling](https://github.com/wildbit/postmark-gem/wiki/Error-Handling)
-* [Troubleshooting](https://github.com/wildbit/postmark-gem/wiki/Troubleshooting)
-* [Known issues and how to resolve them](https://github.com/wildbit/postmark-gem/wiki/Known-issues-and-how-to-resolve-them)
+* [Email sending](https://github.com/wildbit/postmark-rails/wiki/Email-sending)
+* [Error Handling](https://github.com/wildbit/postmark-rails/wiki/Error-Handling)
+* [Troubleshooting](https://github.com/wildbit/postmark-rails/wiki/Troubleshooting)
+* [Known issues and how to resolve them](https://github.com/wildbit/postmark-rails/wiki/Known-issues-and-how-to-resolve-them)
 
