@@ -54,4 +54,6 @@ end
 
 Next, we will check out [more advanced sending techniques](https://github.com/wildbit/postmark-rails/wiki/Email-sending) and other API features. Check out our wiki pages sidebar for details.
 
+## More examples
+
 For more advanced examples, we suggest visiting [Postmark Ruby Gem wiki pages](https://github.com/wildbit/postmark-gem/wiki).
