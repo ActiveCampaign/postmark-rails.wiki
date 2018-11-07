@@ -10,7 +10,30 @@ To read more about tokens, check out our [developer docs](https://postmarkapp.co
 
 ### Sending your first email
 
-Sending email with [Postmark](https://postmarkapp.com/) is super easy, check out the following code example.
+Sending email with [Postmark](https://postmarkapp.com/) is super easy, steps are the following.
+
+Add `postmark-rails` to your Gemfile and run `bundle install`.
+
+``` ruby
+gem 'postmark-rails'
+```
+
+Save your Postmark API token to [config/secrets.yml](http://guides.rubyonrails.org/4_1_release_notes.html#config-secrets-yml).
+
+``` yaml
+postmark_api_token: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+```
+
+Set Postmark as your preferred mail delivery method via `config/application.rb`:
+
+``` ruby
+config.action_mailer.delivery_method = :postmark
+config.action_mailer.postmark_settings = { :api_token => Rails.application.secrets.postmark_api_token }
+```
+
+**Note**: The `postmark_settings` hash can contain [any options](https://github.com/wildbit/postmark-gem#communicating-with-the-api) supported by `Postmark::ApiClient`.
+
+After setting it all up, you can send emails like this:
 
 ```ruby
 
