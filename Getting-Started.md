@@ -31,7 +31,7 @@ config.action_mailer.delivery_method = :postmark
 config.action_mailer.postmark_settings = { :api_token => Rails.application.secrets.postmark_api_token }
 ```
 
-**Note**: The `postmark_settings` hash can contain [any options](https://github.com/wildbit/postmark-gem#communicating-with-the-api) supported by `Postmark::ApiClient`.
+**Note**: The `postmark_settings` hash can contain [any options](https://github.com/wildbit/postmark-gem/wiki/Getting-Started) supported by `Postmark::ApiClient`.
 
 After setting it all up, you can send emails like this:
 
