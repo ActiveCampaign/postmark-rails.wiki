@@ -85,3 +85,7 @@ class TestMailer < ActionMailer::Base
 
 end
 ```
+
+## More examples
+
+For more advanced examples, we suggest visiting [Postmark Ruby Gem wiki pages](https://github.com/wildbit/postmark-gem/wiki).
