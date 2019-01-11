@@ -2,6 +2,7 @@
 
 * [Overview](https://github.com/wildbit/postmark-rails/wiki)
 * [Getting started](https://github.com/wildbit/postmark-rails/wiki/Getting-Started)
+* [Using Postmark Templates](https://github.com/wildbit/postmark-rails/wiki/Using-Postmark-Templates)
 
 ## API overview
 
@@ -9,4 +10,3 @@
 * [Error Handling](https://github.com/wildbit/postmark-rails/wiki/Error-Handling)
 * [Troubleshooting](https://github.com/wildbit/postmark-rails/wiki/Troubleshooting)
 * [Known issues and how to resolve them](https://github.com/wildbit/postmark-rails/wiki/Known-issues-and-how-to-resolve-them)
-
