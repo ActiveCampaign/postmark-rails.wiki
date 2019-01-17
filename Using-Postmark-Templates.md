@@ -42,7 +42,7 @@ To pass a model to your template, assign it as a hash to the new `#template_mode
 
 ``` ruby
 def test
-  self.template_model = { product_name: 'Postmark', name: 'Chris Nagele' }
+  self.template_model = { product_name: 'Postmark', name: 'Chris N' }
 
   mail to: 'recipient@example.org'
 end
@@ -72,7 +72,7 @@ Alias: "welcome"
 Model:
 {
   "product_name": "Postmark",
-  "name": "Chris Nagele"
+  "name": "Chris N"
 }
 
 Use the #prerender method on this object to contact the Postmark API to pre-render the template.
