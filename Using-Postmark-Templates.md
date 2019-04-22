@@ -8,6 +8,8 @@ Out of the box, Rails’ ActionMailer comes with a rich toolkit for rendering em
 The `postmark-rails` gem version `0.19.0` (and above) is here to help you! To create a Mailer with templates support, inherit from `PostmarkRails::TemplatedMailer`:
 
 ``` ruby
+require 'postmark-rails/templated_mailer'
+
 class MyMailer < PostmarkRails::TemplatedMailer
 end
 ```
@@ -15,6 +17,8 @@ end
 Alternatively (e.g., if you’d prefer to keep some shared code in `ApplicationMailer`), include a special mixin:
 
 ``` ruby
+require 'postmark-rails/templated_mailer'
+
 class MyMailer < ApplicationMailer
   include PostmarkRails::TemplatedMailerMixin
 end
