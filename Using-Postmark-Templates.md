@@ -33,22 +33,13 @@ def test
 end
 ```
 
-To override the default template alias, provide a `postmark_template_alias` header when you call `#mail`:
-
-``` ruby
-def test
-  # will use the "cookies" template
-  mail to: 'recipient@example.org', postmark_template_alias: 'cookies'
-end
-```
-
-To pass a model to your template, assign it as a hash to the new `#template_model=` accessor:
+To override the default template alias, provide a `postmark_template_alias` header when you call `#mail` along with a template model for your template:
 
 ``` ruby
 def test
   self.template_model = { product_name: 'Postmark', name: 'Chris N' }
 
-  mail to: 'recipient@example.org'
+  mail to: 'recipient@example.org', postmark_template_alias: 'cookies'
 end
 ```
 
