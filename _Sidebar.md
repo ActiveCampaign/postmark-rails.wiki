@@ -3,7 +3,7 @@
 * [Overview](https://github.com/wildbit/postmark-rails/wiki)
 * [Getting started](https://github.com/wildbit/postmark-rails/wiki/Getting-Started)
 * [Using Postmark Templates](https://github.com/wildbit/postmark-rails/wiki/Using-Postmark-Templates)
-* [Using Postmark with Devise gem](https://github.com/wildbit/postmark-rails/wiki/Using-Postmark-with-Devise-gem)
+* [Using Postmark with Devise](https://github.com/wildbit/postmark-rails/wiki/Using-Postmark-with-Devise-gem)
 
 ## API overview
 
