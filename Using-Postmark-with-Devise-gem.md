@@ -2,7 +2,7 @@ _Tested with Rails 6.0.3.2 and Devise 4.7.2_
 
 ## Sending Devise's transactional emails with Rails templates
 
-In order to send the default Devise's transactional emails with Postmark, you only need to configure the `mailer_sender`
+In order to send the default [Devise](https://github.com/heartcombo/devise)'s transactional emails with Postmark, you only need to configure the `mailer_sender`
 option in _config/initializers/devise.rb_:
 
 ```ruby
