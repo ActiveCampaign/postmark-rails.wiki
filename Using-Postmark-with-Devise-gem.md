@@ -32,7 +32,7 @@ class UserMailer < Devise::Mailer
   include Devise::Controllers::UrlHelpers
   default from: '<YOUR SENDER SIGNATURE EMAIL ADDRESS>'
 
-  # Override Device's action(s). By convention we will try to send this email using a template with an alias that
+  # Override Devise's action(s). By convention we will try to send this email using a template with an alias that
   # matches the action name. Such template must exist in the Postmark server associated with this mailer. In this case
   # the expected alias is: "reset_password_instructions".
   # You can also set the template alias explicitly: `mail to: record.email, postmark_template_alias: "my-reset-pass"`
