@@ -7,3 +7,5 @@ In case that won't work you can run `bundle update postmark`, though first comma
 
 You can check out the version of the Postmark gem being used in `Gemfile.lock` file.
 It should be located above postmark-rails.
+
+More details about Postmark TLS update can be found [here](https://postmarkapp.com/updates/upcoming-tls-configuration-changes-for-api-users-action-may-be-required).
