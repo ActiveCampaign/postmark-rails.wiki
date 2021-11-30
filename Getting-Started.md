@@ -71,6 +71,26 @@ end
 
 Next, we will check out [more advanced sending techniques](https://github.com/wildbit/postmark-rails/wiki/Email-sending) and other API features. Check out our wiki pages sidebar for details.
 
+## Configuration in case when multiple server tokens will be used
+
+In case you plan to use multiple server API tokens you could [send emails with Dynamic Delivery Options](https://edgeguides.rubyonrails.org/action_mailer_basics.html#sending-emails-with-dynamic-delivery-options).
+
+You could provide a server token inside the mailer action like in the following example:
+
+```
+class TestMailer < ApplicationMailer
+  def hello
+    mail(
+      to: 'alice@example.com',
+      subject: 'Hello from Postmark',
+      delivery_method_options: {
+        api_token: '"your-api-token-xxxx-xxxxxxxxxxxx"'
+      }
+    )
+  end
+end
+```
+
 ## More examples
 
 For more advanced examples, we suggest visiting [Postmark Ruby Gem wiki pages](https://github.com/wildbit/postmark-gem/wiki).
