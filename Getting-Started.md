@@ -73,7 +73,7 @@ Next, we will check out [more advanced sending techniques](https://github.com/wi
 
 ## In case you plan to use multiple server API tokens 
 
-In case you plan to use multiple server API tokens for sending you could [send emails with Dynamic Delivery Options](https://edgeguides.rubyonrails.org/action_mailer_basics.html#sending-emails-with-dynamic-delivery-options).
+In case you plan to use multiple server API tokens setting `config/application.rb` might not be sufficient for your needs. What you could do is [send emails with Dynamic Delivery Options](https://edgeguides.rubyonrails.org/action_mailer_basics.html#sending-emails-with-dynamic-delivery-options).
 
 All you would need to do is provide a server API token inside the mailer action like in the following example:
 
