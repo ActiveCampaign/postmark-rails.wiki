@@ -71,11 +71,11 @@ end
 
 Next, we will check out [more advanced sending techniques](https://github.com/wildbit/postmark-rails/wiki/Email-sending) and other API features. Check out our wiki pages sidebar for details.
 
-## Configuration in case when multiple server tokens will be used
+## In case you plan to use multiple server API tokens 
 
-In case you plan to use multiple server API tokens you could [send emails with Dynamic Delivery Options](https://edgeguides.rubyonrails.org/action_mailer_basics.html#sending-emails-with-dynamic-delivery-options).
+In case you plan to use multiple server API tokens for sending you could [send emails with Dynamic Delivery Options](https://edgeguides.rubyonrails.org/action_mailer_basics.html#sending-emails-with-dynamic-delivery-options).
 
-You could provide a server token inside the mailer action like in the following example:
+All you would need to do is provide a server API token inside the mailer action like in the following example:
 
 ```
 class TestMailer < ApplicationMailer
