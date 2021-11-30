@@ -77,7 +77,7 @@ In case you plan to use multiple server API tokens for sending you could [send e
 
 All you would need to do is provide a server API token inside the mailer action like in the following example:
 
-```
+``` ruby
 class TestMailer < ApplicationMailer
   def hello
     mail(
