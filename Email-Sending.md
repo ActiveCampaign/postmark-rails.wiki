@@ -1,6 +1,6 @@
 ## Sending attachments
 
-You can send file attachments with Postmark. Read our Developer docs for [additional information](http://developer.postmarkapp.com/developer-build.html#attachments).
+You can send file attachments with Postmark. Read our Developer docs for [additional information](https://postmarkapp.com/developer/user-guide/send-email-with-api#attachments).
 
 The Postmark gem is compatible with [ActionMailer attachments API](http://api.rubyonrails.org/classes/ActionMailer/Base.html#method-i-attachments). It allows you to specify the name, content-type and other attributes for your attachments.
 
